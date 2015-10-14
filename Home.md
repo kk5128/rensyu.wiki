@@ -29,3 +29,9 @@
 　  
 
 #太字(bold)
+#斜体(italic)
+#ハイパーリンク(Links)
+#テーブル(Tables)
+#作業リスト(Task lists)
+
+
